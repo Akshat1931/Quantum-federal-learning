@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qfl-client"
+version = "0.1.0"
+description = "Quantum FL Client using PennyLane"
+requires-python = ">=3.11"
+dependencies = [
+	"pennylane>=0.35.0",
+	"numpy>=1.26.0",
+	"requests>=2.31.0",
+]
+
+

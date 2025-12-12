@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: qfl-client
+Version: 0.1.0
+Summary: Quantum FL Client using PennyLane
+Requires-Python: >=3.11
+Requires-Dist: pennylane>=0.35.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: requests>=2.31.0

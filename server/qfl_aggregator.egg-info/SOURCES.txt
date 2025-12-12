@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+app/__init__.py
+app/main.py
+app/round_manager.py
+qfl_aggregator.egg-info/PKG-INFO
+qfl_aggregator.egg-info/SOURCES.txt
+qfl_aggregator.egg-info/dependency_links.txt
+qfl_aggregator.egg-info/requires.txt
+qfl_aggregator.egg-info/top_level.txt

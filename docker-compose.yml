@@ -1,0 +1,39 @@
+version: "3.9"
+
+services:
+  server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    container_name: qfl_server
+    environment:
+      - PYTHONUNBUFFERED=1
+    ports:
+      - "8000:8000"
+    restart: "no"
+
+  client1:
+    build:
+      context: .
+      dockerfile: client/Dockerfile
+    container_name: qfl_client1
+    environment:
+      - SERVER_URL=http://server:8000
+      - CLIENT_ID=client_1
+    depends_on:
+      - server
+    restart: "no"
+
+  client2:
+    build:
+      context: .
+      dockerfile: client/Dockerfile
+    container_name: qfl_client2
+    environment:
+      - SERVER_URL=http://server:8000
+      - CLIENT_ID=client_2
+    depends_on:
+      - server
+    restart: "no"
+
+

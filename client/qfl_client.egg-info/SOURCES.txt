@@ -1,0 +1,8 @@
+README.md
+client.py
+pyproject.toml
+qfl_client.egg-info/PKG-INFO
+qfl_client.egg-info/SOURCES.txt
+qfl_client.egg-info/dependency_links.txt
+qfl_client.egg-info/requires.txt
+qfl_client.egg-info/top_level.txt
